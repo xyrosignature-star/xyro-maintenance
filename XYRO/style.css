@@ -1,0 +1,1043 @@
+/*==================================================
+  XYRO Premium Maintenance Page
+  style.css
+  Part 1
+==================================================*/
+
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+/*=========================
+  RESET
+=========================*/
+
+*,
+*::before,
+*::after{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+
+    font-family:'Poppins',sans-serif;
+
+    color:#ffffff;
+
+    overflow:hidden;
+
+    min-height:100vh;
+
+    position:relative;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:
+    radial-gradient(circle at top left,#3b2d0a 0%,transparent 35%),
+    radial-gradient(circle at bottom right,#2a1b07 0%,transparent 35%),
+    linear-gradient(135deg,#060606 0%,#0f1012 45%,#17181b 100%);
+}
+
+
+/*=========================
+  SELECTION
+=========================*/
+
+::selection{
+
+background:#d4af37;
+
+color:#000;
+
+}
+
+
+/*=========================
+  BACKGROUND
+=========================*/
+
+body::before{
+
+content:"";
+
+position:absolute;
+
+inset:0;
+
+background-image:
+
+linear-gradient(rgba(255,255,255,.025) 1px,transparent 1px),
+
+linear-gradient(90deg,rgba(255,255,255,.025) 1px,transparent 1px);
+
+background-size:55px 55px;
+
+opacity:.45;
+
+pointer-events:none;
+
+}
+
+body::after{
+
+content:"";
+
+position:absolute;
+
+inset:0;
+
+background:
+
+radial-gradient(circle at center,
+
+transparent 45%,
+
+rgba(0,0,0,.55));
+
+pointer-events:none;
+
+}
+
+
+/*=========================
+  PARTICLES
+=========================*/
+
+#particles{
+
+position:fixed;
+
+inset:0;
+
+pointer-events:none;
+
+overflow:hidden;
+
+z-index:0;
+
+}
+
+
+/*=========================
+  GOLD GLOW
+=========================*/
+
+.background-glow{
+
+position:absolute;
+
+border-radius:50%;
+
+filter:blur(120px);
+
+opacity:.30;
+
+animation:glowFloat 12s ease-in-out infinite;
+
+z-index:0;
+
+}
+
+.glow1{
+
+width:420px;
+
+height:420px;
+
+top:-120px;
+
+left:-120px;
+
+background:#b78c1b;
+
+}
+
+.glow2{
+
+width:380px;
+
+height:380px;
+
+right:-120px;
+
+bottom:-120px;
+
+background:#d6b35a;
+
+animation-delay:4s;
+
+}
+
+
+/*=========================
+  MAIN CARD
+=========================*/
+
+.maintenance-card{
+
+position:relative;
+
+z-index:5;
+
+width:min(900px,92%);
+
+padding:60px 55px;
+
+text-align:center;
+
+border-radius:30px;
+
+background:
+
+rgba(255,255,255,.05);
+
+backdrop-filter:blur(22px);
+
+-webkit-backdrop-filter:blur(22px);
+
+border:1px solid rgba(255,255,255,.08);
+
+box-shadow:
+
+0 20px 70px rgba(0,0,0,.55),
+
+0 0 0 1px rgba(255,255,255,.04) inset;
+
+animation:cardFade .9s ease;
+
+}
+
+
+/*=========================
+  LOGO
+=========================*/
+
+.logo-area{
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+margin-bottom:30px;
+
+}
+
+.logo-area img{
+
+width:165px;
+
+height:auto;
+
+user-select:none;
+
+filter:
+
+drop-shadow(0 0 18px rgba(212,175,55,.35));
+
+animation:logoFloat 5s ease-in-out infinite;
+
+}
+
+
+/*=========================
+  BADGE
+=========================*/
+
+.badge{
+
+display:inline-flex;
+
+align-items:center;
+
+gap:10px;
+
+padding:11px 22px;
+
+margin-bottom:30px;
+
+border-radius:999px;
+
+font-size:14px;
+
+font-weight:600;
+
+letter-spacing:.7px;
+
+background:
+
+rgba(212,175,55,.10);
+
+border:1px solid rgba(212,175,55,.25);
+
+color:#f3d36b;
+
+}
+
+.badge i{
+
+font-size:15px;
+
+}
+
+
+/*=========================
+  TITLE
+=========================*/
+
+h1{
+
+font-size:52px;
+
+font-weight:800;
+
+line-height:1.15;
+
+margin-bottom:20px;
+
+letter-spacing:-1px;
+
+background:
+
+linear-gradient(180deg,#ffffff,#e5e5e5);
+
+-webkit-background-clip:text;
+
+-webkit-text-fill-color:transparent;
+
+}
+
+
+/*=========================
+  SUBTITLE
+=========================*/
+
+.subtitle{
+
+max-width:720px;
+
+margin:auto;
+
+font-size:17px;
+
+line-height:1.9;
+
+color:#d2d2d2;
+
+font-weight:400;
+
+}
+
+/* ===== END OF PART 1 ===== */
+/*==================================================
+  XYRO Premium Maintenance Page
+  style.css
+  Part 2
+==================================================*/
+
+
+/*=========================
+  DIVIDER
+=========================*/
+
+.divider{
+
+width:110px;
+
+height:2px;
+
+margin:40px auto;
+
+background:linear-gradient(
+90deg,
+transparent,
+#d4af37,
+transparent
+);
+
+border-radius:100px;
+
+position:relative;
+
+overflow:hidden;
+
+}
+
+.divider::before{
+
+content:"";
+
+position:absolute;
+
+top:0;
+
+left:-35%;
+
+width:35%;
+
+height:100%;
+
+background:rgba(255,255,255,.9);
+
+filter:blur(2px);
+
+animation:dividerMove 3.5s linear infinite;
+
+}
+
+
+/*=========================
+  CONTACT SECTION
+=========================*/
+
+h3{
+
+font-size:24px;
+
+font-weight:700;
+
+margin-bottom:12px;
+
+color:#ffffff;
+
+}
+
+.contact-text{
+
+font-size:15px;
+
+color:#bdbdbd;
+
+margin-bottom:35px;
+
+line-height:1.8;
+
+}
+
+
+/*=========================
+  SOCIAL BUTTONS
+=========================*/
+
+.social-buttons{
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+gap:18px;
+
+flex-wrap:wrap;
+
+}
+
+.social-buttons a{
+
+display:flex;
+
+align-items:center;
+
+justify-content:center;
+
+gap:12px;
+
+padding:16px 28px;
+
+min-width:190px;
+
+border-radius:60px;
+
+text-decoration:none;
+
+font-size:15px;
+
+font-weight:600;
+
+color:#ffffff;
+
+background:rgba(255,255,255,.05);
+
+border:1px solid rgba(255,255,255,.10);
+
+backdrop-filter:blur(18px);
+
+-webkit-backdrop-filter:blur(18px);
+
+transition:
+all .35s ease;
+
+box-shadow:
+
+0 8px 25px rgba(0,0,0,.25);
+
+}
+
+.social-buttons a i{
+
+font-size:19px;
+
+transition:.35s;
+
+}
+
+
+/* Hover */
+
+.social-buttons a:hover{
+
+transform:
+
+translateY(-6px)
+scale(1.04);
+
+background:
+
+linear-gradient(
+135deg,
+#d4af37,
+#f0d36f
+);
+
+color:#111111;
+
+border-color:#f4d77b;
+
+box-shadow:
+
+0 15px 40px rgba(212,175,55,.35);
+
+}
+
+.social-buttons a:hover i{
+
+transform:rotate(-10deg) scale(1.15);
+
+}
+
+
+/* Active */
+
+.social-buttons a:active{
+
+transform:scale(.96);
+
+}
+
+
+/*=========================
+  FOOTER
+=========================*/
+
+footer{
+
+margin-top:45px;
+
+padding-top:28px;
+
+border-top:1px solid rgba(255,255,255,.08);
+
+}
+
+footer p{
+
+font-size:14px;
+
+color:#8d8d8d;
+
+letter-spacing:.5px;
+
+}
+
+
+/*=========================
+  RESPONSIVE
+=========================*/
+
+@media (max-width:992px){
+
+.maintenance-card{
+
+padding:50px 35px;
+
+}
+
+h1{
+
+font-size:42px;
+
+}
+
+.logo-area img{
+
+width:145px;
+
+}
+
+}
+
+
+@media (max-width:768px){
+
+body{
+
+padding:20px;
+
+overflow:auto;
+
+}
+
+.maintenance-card{
+
+padding:40px 25px;
+
+border-radius:24px;
+
+}
+
+h1{
+
+font-size:34px;
+
+}
+
+.subtitle{
+
+font-size:15px;
+
+line-height:1.8;
+
+}
+
+.contact-text{
+
+font-size:14px;
+
+}
+
+.social-buttons{
+
+flex-direction:column;
+
+}
+
+.social-buttons a{
+
+width:100%;
+
+min-width:100%;
+
+}
+
+.logo-area img{
+
+width:125px;
+
+}
+
+}
+
+
+@media (max-width:480px){
+
+h1{
+
+font-size:28px;
+
+}
+
+.subtitle{
+
+font-size:14px;
+
+}
+
+.badge{
+
+font-size:12px;
+
+padding:10px 18px;
+
+}
+
+footer p{
+
+font-size:12px;
+
+}
+
+}
+
+/* ===== END OF PART 2 ===== */
+/*==================================================
+  XYRO Premium Maintenance Page
+  style.css
+  Part 3 (Final)
+==================================================*/
+
+
+/*=========================
+  CARD ENTRANCE
+=========================*/
+
+@keyframes cardFade{
+
+0%{
+
+opacity:0;
+
+transform:translateY(40px) scale(.96);
+
+}
+
+100%{
+
+opacity:1;
+
+transform:translateY(0) scale(1);
+
+}
+
+}
+
+
+/*=========================
+  FLOATING LOGO
+=========================*/
+
+@keyframes logoFloat{
+
+0%{
+
+transform:translateY(0px);
+
+}
+
+25%{
+
+transform:translateY(-8px);
+
+}
+
+50%{
+
+transform:translateY(-15px);
+
+}
+
+75%{
+
+transform:translateY(-8px);
+
+}
+
+100%{
+
+transform:translateY(0px);
+
+}
+
+}
+
+
+/*=========================
+  GOLD GLOW ANIMATION
+=========================*/
+
+@keyframes glowFloat{
+
+0%{
+
+transform:translate(0,0) scale(1);
+
+opacity:.18;
+
+}
+
+25%{
+
+transform:translate(40px,-25px) scale(1.08);
+
+opacity:.30;
+
+}
+
+50%{
+
+transform:translate(0,-40px) scale(1.12);
+
+opacity:.22;
+
+}
+
+75%{
+
+transform:translate(-30px,15px) scale(1.05);
+
+opacity:.28;
+
+}
+
+100%{
+
+transform:translate(0,0) scale(1);
+
+opacity:.18;
+
+}
+
+}
+
+
+/*=========================
+  DIVIDER SHINE
+=========================*/
+
+@keyframes dividerMove{
+
+0%{
+
+left:-35%;
+
+}
+
+100%{
+
+left:135%;
+
+}
+
+}
+
+
+/*=========================
+  SOCIAL BUTTON PULSE
+=========================*/
+
+.social-buttons a{
+
+position:relative;
+
+overflow:hidden;
+
+}
+
+.social-buttons a::before{
+
+content:"";
+
+position:absolute;
+
+top:0;
+
+left:-120%;
+
+width:55%;
+
+height:100%;
+
+background:
+
+linear-gradient(
+
+90deg,
+
+transparent,
+
+rgba(255,255,255,.45),
+
+transparent
+
+);
+
+transform:skewX(-25deg);
+
+transition:.8s;
+
+}
+
+.social-buttons a:hover::before{
+
+left:150%;
+
+}
+
+
+/*=========================
+  LOGO HOVER
+=========================*/
+
+.logo-area img{
+
+transition:.4s ease;
+
+cursor:pointer;
+
+}
+
+.logo-area img:hover{
+
+transform:scale(1.05);
+
+filter:
+
+drop-shadow(0 0 30px rgba(212,175,55,.65));
+
+}
+
+
+/*=========================
+  CARD HOVER
+=========================*/
+
+.maintenance-card{
+
+transition:.45s ease;
+
+}
+
+.maintenance-card:hover{
+
+transform:translateY(-3px);
+
+box-shadow:
+
+0 25px 80px rgba(0,0,0,.65),
+
+0 0 45px rgba(212,175,55,.08);
+
+}
+
+
+/*=========================
+  SCROLLBAR
+=========================*/
+
+::-webkit-scrollbar{
+
+width:8px;
+
+}
+
+::-webkit-scrollbar-track{
+
+background:#0b0b0b;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+background:#7d6522;
+
+border-radius:50px;
+
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+background:#d4af37;
+
+}
+
+
+/*=========================
+  SMOOTH TRANSITIONS
+=========================*/
+
+body,
+h1,
+h3,
+p,
+a,
+img,
+.badge,
+.maintenance-card{
+
+transition:
+
+color .3s ease,
+
+background .3s ease,
+
+border-color .3s ease,
+
+box-shadow .3s ease;
+
+}
+
+
+/*=========================
+  REDUCE MOTION
+=========================*/
+
+@media (prefers-reduced-motion: reduce){
+
+*,
+*::before,
+*::after{
+
+animation:none !important;
+
+transition:none !important;
+
+scroll-behavior:auto !important;
+
+}
+
+}
+
+
+/*=========================
+  PRINT
+=========================*/
+
+@media print{
+
+body{
+
+background:#fff;
+
+color:#000;
+
+}
+
+.background-glow,
+#particles{
+
+display:none;
+
+}
+
+.maintenance-card{
+
+box-shadow:none;
+
+border:1px solid #ccc;
+
+background:#fff;
+
+}
+
+.social-buttons{
+
+display:none;
+
+}
+
+}
+
+
+/*==================================================
+  END OF FILE
+==================================================*/
